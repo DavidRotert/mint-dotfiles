@@ -257,7 +257,7 @@
       <property name="names-visible" type="empty"/>
       <property name="show-frame" type="empty"/>
       <property name="items" type="array">
-        <value type="string" value="17975439055.desktop"/>
+        <value type="string" value="17975440673.desktop"/>
       </property>
     </property>
     <property name="plugin-9" type="string" value="pulseaudio">
@@ -383,17 +383,17 @@
     </property>
     <property name="plugin-24" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="17975438502.desktop"/>
+        <value type="string" value="17975440191.desktop"/>
       </property>
     </property>
     <property name="plugin-25" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="17975438914.desktop"/>
+        <value type="string" value="17975440462.desktop"/>
       </property>
     </property>
     <property name="plugin-17" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="17975439146.desktop"/>
+        <value type="string" value="17975440774.desktop"/>
       </property>
     </property>
     <property name="plugin-22" type="string" value="power-manager-plugin"/>
