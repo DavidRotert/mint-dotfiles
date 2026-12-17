@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.1" encoding="UTF-8"?>
 
 <channel name="thunar" version="1.0">
   <property name="misc-volume-management" type="empty"/>
@@ -26,4 +26,5 @@
   <property name="last-image-preview-visible" type="bool" value="false"/>
   <property name="last-splitview-separator-position" type="int" value="341"/>
   <property name="last-side-pane" type="string" value="ThunarShortcutsPane"/>
+  <property name="last-toolbar-items" type="string" value="menu:0,back:1,forward:1,open-parent:1,open-home:1,undo:0,redo:0,zoom-in:0,zoom-out:0,zoom-reset:0,view-as-icons:0,view-as-detailed-list:0,view-as-compact-list:0,toggle-split-view:1,location-bar:1,reload:1,search:1,uca-action-1699624934163762-1:0,uca-action-1699624934163957-2:0,uca-action-1732456126418362-1:0,uca-action-1699624934164150-3:0,uca-action-1699624934164406-5:0,uca-action-1367866030392883-3:0,uca-action-1671274155139573-1:0,new-tab:0,new-window:0,view-switcher:0"/>
 </channel>

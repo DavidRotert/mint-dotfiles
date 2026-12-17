@@ -1,12 +1,12 @@
 [Desktop Entry]
+Name[de]=Dateimanager Thunar
 Name=Thunar File Manager
-Name[de]=Thunar-Dateiverwaltung
+Comment[de]=Das Dateisystem im Dateimanager anzeigen
 Comment=Browse the filesystem with the file manager
-Comment[de]=Das Dateisystem in der Dateiverwaltung anzeigen
-GenericName=File Manager
 GenericName[de]=Dateiverwaltung
+GenericName=File Manager
+Keywords[de]=Dateiverwaltung;Explorer;Finder;Browser;Ordner;Verzeichnisse;Verzeichnisse;Partitionen;Laufwerke;Netzwerk;Geräte;Umbenennen;Verschieben;Kopieren;Löschen;Berechtigungen;Home;Papierkorb;
 Keywords=file manager;explorer;finder;browser;folders;directory;directories;partitions;drives;network;devices;rename;move;copy;delete;permissions;home;trash;
-Keywords[de]=Dateiverwaltung;Explorer;Finder;Browser;Ordner;Verzeichnisse;Verzeichnisse;Partitionen;Laufwerke;Netzwerk;Geräte;Umbenennen;Verschieben;Kopieren;Löschen;Zugriffsrechte;Home;Papierkorb;
 Exec=thunar %U
 Icon=org.xfce.thunar
 Terminal=false
@@ -18,16 +18,16 @@ Actions=open-home;open-computer;open-trash;
 X-XFCE-Source=file:///usr/share/applications/thunar.desktop
 
 [Desktop Action open-home]
-Name=Home
 Name[de]=Persönlicher Ordner
+Name=Home
 Exec=thunar %U
 
 [Desktop Action open-computer]
-Name=Computer
 Name[de]=Rechner
+Name=Computer
 Exec=thunar computer:///
 
 [Desktop Action open-trash]
-Name=Trash
 Name[de]=Papierkorb
+Name=Trash
 Exec=thunar trash:///

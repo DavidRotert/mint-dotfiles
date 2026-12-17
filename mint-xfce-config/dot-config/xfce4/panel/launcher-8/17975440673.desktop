@@ -1,13 +1,13 @@
 [Desktop Entry]
 Version=1.0
-Name=Xfce Terminal
 Name[de]=Xfce-Terminal
-Comment=Terminal Emulator
+Name=Xfce Terminal
 Comment[de]=Terminal-Programm
-GenericName=Terminal Emulator
+Comment=Terminal Emulator
 GenericName[de]=Terminal-Programm
-Keywords=terminal;command line;prompt;cli;cmd;xterm;bash;shell;dos;
+GenericName=Terminal Emulator
 Keywords[de]=Terminal;Befehlszeile;Eingabeaufforderung;cli;cmd;xterm;bash;shell;dos;
+Keywords=terminal;command line;prompt;cli;cmd;xterm;bash;shell;dos;
 Exec=xfce4-terminal
 Icon=org.xfce.terminal
 Terminal=false
@@ -18,6 +18,6 @@ Actions=preferences;
 X-XFCE-Source=file:///usr/share/applications/xfce4-terminal.desktop
 
 [Desktop Action preferences]
-Name=Terminal Preferences
 Name[de]=Einstellungen
+Name=Terminal Preferences
 Exec=xfce4-terminal --preferences
