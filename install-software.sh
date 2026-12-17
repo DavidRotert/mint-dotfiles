@@ -4,6 +4,7 @@
 sudo apt install \
     openjdk-21-jdk \
     shellcheck \
+    python3-pip \
     python3-venv
 
 # Install Podman
