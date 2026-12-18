@@ -19,7 +19,6 @@
         <value type="int" value="24"/>
         <value type="int" value="25"/>
         <value type="int" value="8"/>
-        <value type="int" value="17"/>
         <value type="int" value="2"/>
       </property>
       <property name="background-alpha" type="empty"/>
@@ -257,7 +256,7 @@
       <property name="names-visible" type="empty"/>
       <property name="show-frame" type="empty"/>
       <property name="items" type="array">
-        <value type="string" value="17975440673.desktop"/>
+        <value type="string" value="179758320219.desktop"/>
       </property>
     </property>
     <property name="plugin-9" type="string" value="pulseaudio">
@@ -296,16 +295,15 @@
         <value type="string" value="Switch theme mode.desktop"/>
       </property>
       <property name="recent" type="array">
+        <value type="string" value="xfce-ui-settings.desktop"/>
+        <value type="string" value="org.x.clockenstein.Clocks.desktop"/>
+        <value type="string" value="webapp-manager.desktop"/>
+        <value type="string" value="Switch theme mode.desktop"/>
+        <value type="string" value="org.gnome.Firmware.desktop"/>
+        <value type="string" value="xfce-wmtweaks-settings.desktop"/>
+        <value type="string" value="xfce-wm-settings.desktop"/>
         <value type="string" value="Zoom.desktop"/>
-        <value type="string" value="xfce-session-settings.desktop"/>
-        <value type="string" value="com.nextcloud.desktopclient.nextcloud.desktop"/>
         <value type="string" value="mintdrivers.desktop"/>
-        <value type="string" value="xfce4-appfinder.desktop"/>
-        <value type="string" value="mintreport.desktop"/>
-        <value type="string" value="org.x.unfold.desktop"/>
-        <value type="string" value="fortune.desktop"/>
-        <value type="string" value="org.xfce.Catfish.desktop"/>
-        <value type="string" value="install4j_10fxfwn-SoapUI-5.10.0.desktop"/>
       </property>
       <property name="menu-opacity" type="int" value="100"/>
       <property name="search-actions" type="int" value="6">
@@ -383,17 +381,12 @@
     </property>
     <property name="plugin-24" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="17975440191.desktop"/>
+        <value type="string" value="179758317517.desktop"/>
       </property>
     </property>
     <property name="plugin-25" type="string" value="launcher">
       <property name="items" type="array">
-        <value type="string" value="17975440462.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-17" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17975440774.desktop"/>
+        <value type="string" value="179758318518.desktop"/>
       </property>
     </property>
     <property name="plugin-22" type="string" value="power-manager-plugin"/>
