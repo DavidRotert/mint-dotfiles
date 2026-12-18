@@ -38,4 +38,5 @@ echo "=== Install base software"
 sudo apt install \
     xcape \
     qt5ct \
-    qt6ct
+    qt6ct \
+    xfce4-panel-profiles
