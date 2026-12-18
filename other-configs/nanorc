@@ -339,20 +339,23 @@ set selectedcolor ,blue
 set zap
 
 # Set modern keybindings (like in Nano 8.0):
-bind ^Q exit all
-bind ^X cut main
-bind ^C copy main
-bind ^V paste all
-bind ^Z undo main
-bind ^Y redo main
-bind ^O insert main
-bind ^S savefile main
-bind ^W writeout main
-bind ^F whereis all
-bind ^B wherewas all
-bind ^G findnext all
-bind ^D findprevious all
-bind ^A mark main
-bind ^P location main
-bind ^T gotoline main
-bind ^E execute main
+#bind ^Q exit all
+#bind ^X cut main
+
+#bind ^X exit all
+#bind ^Q cut main
+#bind ^C copy main
+#bind ^V paste all
+#bind ^Z undo main
+#bind ^Y redo main
+#bind ^O insert main
+#bind ^S savefile main
+#bind ^W writeout main
+#bind ^F whereis all
+#bind ^B wherewas all
+#bind ^G findnext all
+#bind ^D findprevious all
+#bind ^A mark main
+#bind ^P location main
+#bind ^T gotoline main
+#bind ^E execute main
